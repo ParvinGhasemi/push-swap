@@ -6,7 +6,7 @@
 /*   By: pamohamm <pamohamm@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/07 21:27:35 by pamohamm          #+#    #+#             */
-/*   Updated: 2026/03/09 08:28:45 by pamohamm         ###   ########.fr       */
+/*   Updated: 2026/03/11 06:13:51 by pamohamm         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,6 +70,26 @@ int	ps_build_stack_a(t_stack *a, char **tokens);
 
 
 void	ps_assign_index(t_stack *a);
+
+
+/* 		operations.c 		*/
+void	ps_sa(t_stack *a);
+void	ps_sb(t_stack *b);
+void	ps_ss(t_stack *a, t_stack *b);
+void	ps_pa(t_stack *a, t_stack *b);
+void	ps_pb(t_stack *a, t_stack *b);
+void	ps_ra(t_stack *a);
+void	ps_rb(t_stack *b);
+void	ps_rr(t_stack *a, t_stack *b);
+void	ps_rra(t_stack *a);
+void	ps_rrb(t_stack *b);
+void	ps_rrr(t_stack *a, t_stack *b);
+
+
+
+
+
+
 
 
 // int		main(int argc, char **argv);

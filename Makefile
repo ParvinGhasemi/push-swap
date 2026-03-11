@@ -10,7 +10,14 @@ LIBFT_DIR = libft
 LIBFT = $(LIBFT_DIR)/libft.a
 
 DEPS = push_swap.h
-SRCS = args.c stacks.c stack_building.c parse_number.c index.c 
+SRCS =	args.c \
+		stacks.c \
+		stack_building.c \
+		parse_number.c \
+		index_finding.c \
+		ops_swap.c 
+#		operations.c \
+
 OBJS = $(SRCS:%.c=%.o)
 
 all: $(NAME)
